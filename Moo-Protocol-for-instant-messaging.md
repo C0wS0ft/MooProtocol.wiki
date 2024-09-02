@@ -16,6 +16,5 @@ Moo basics.
  * Message size is limited
 
 4. Nodes are storing
- * Groups (list if user ids)
  * Messages (delivery time only)
   
